@@ -1,5 +1,7 @@
 # ウィザードリィライクRPG（公開版）
 
+**▶ ブラウザで遊ぶ: https://kajimaruoka.github.io/wizardry-like/**
+
 王道ファンタジーのダンジョン探索RPGです。ブラウザで開くだけで遊べます。
 
 ## 遊び方
